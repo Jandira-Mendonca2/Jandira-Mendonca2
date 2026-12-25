@@ -57,6 +57,7 @@ Estou cursando  5º ano de Engengharia Informática no Instituto Superior Polit�
 
   <a href="https://github.com/Jandira-Mendonca2">
     <img
+      style="padding: 30px;"
       alt="GitHub Contributions"
       src="https://github-stats-extended.vercel.app/api?username=Jandira-Mendonca2&show_icons=true&hide=stars,commits,prs,issues&hide_rank=true&theme=default"
     />
