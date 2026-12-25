@@ -1,5 +1,8 @@
-## Hi there 👋
+## Jandira Mendonça
 
+# Jandira Mendonça
+
+**`Estudante de Engenharia Informática`**
 <!--
 **Jandira-Mendonca2/Jandira-Mendonca2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
